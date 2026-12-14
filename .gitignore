@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+# Generated reports and real result files must not be committed.
+*.html
+점검결과*.json

@@ -1,0 +1,184 @@
+﻿{
+  "Tool": "KisaPc 2.0.4",
+  "RunId": "20260101-090000-EXAMPLE-PC",
+  "Computer": "EXAMPLE-PC",
+  "Os": "합성 예제 OS",
+  "User": "example-user",
+  "UserSid": "S-1-5-21-0-0-0-1001",
+  "Executor": "EXAMPLE-PC\\example-user",
+  "StartedAt": "2026-01-01 09:00:00",
+  "SavedAt": "2026-01-01 09:00:00",
+  "Items": [
+    {
+      "Id": "PC-01",
+      "Title": "비밀번호의 주기적 변경",
+      "Severity": "상",
+      "Status": "취약",
+      "Check": {
+        "Status": "취약",
+        "Checks": [
+          {
+            "Name": "합성 세부 점검",
+            "Expected": "예시 기준값",
+            "Actual": "C:\\Users\\example-user\\합성-근거값",
+            "Pass": false
+          }
+        ]
+      },
+      "Current": {
+        "Status": "취약",
+        "Checks": [
+          {
+            "Name": "합성 세부 점검",
+            "Expected": "예시 기준값",
+            "Actual": "C:\\Users\\example-user\\합성-근거값",
+            "Pass": false
+          }
+        ]
+      },
+      "Remediation": null
+    },
+    {
+      "Id": "PC-02",
+      "Title": "비밀번호 관리정책 설정",
+      "Severity": "상",
+      "Status": "양호",
+      "Check": {
+        "Status": "양호",
+        "Checks": [
+          {
+            "Name": "합성 세부 점검",
+            "Expected": "예시 기준값",
+            "Actual": "C:\\Users\\example-user\\합성-근거값",
+            "Pass": true
+          }
+        ]
+      },
+      "Current": {
+        "Status": "양호",
+        "Checks": [
+          {
+            "Name": "합성 세부 점검",
+            "Expected": "예시 기준값",
+            "Actual": "C:\\Users\\example-user\\합성-근거값",
+            "Pass": true
+          }
+        ]
+      },
+      "Remediation": null
+    },
+    {
+      "Id": "PC-03",
+      "Title": "복구 콘솔에서 자동 로그온을 금지하도록 설정",
+      "Severity": "중",
+      "Status": "취약",
+      "Check": {
+        "Status": "취약",
+        "Checks": [
+          {
+            "Name": "합성 세부 점검",
+            "Expected": "예시 기준값",
+            "Actual": "C:\\Users\\example-user\\합성-근거값",
+            "Pass": false
+          }
+        ]
+      },
+      "Current": {
+        "Status": "취약",
+        "Checks": [
+          {
+            "Name": "합성 세부 점검",
+            "Expected": "예시 기준값",
+            "Actual": "C:\\Users\\example-user\\합성-근거값",
+            "Pass": false
+          }
+        ]
+      },
+      "Remediation": null
+    },
+    {
+      "Id": "PC-04",
+      "Title": "공유 폴더 제거",
+      "Severity": "상",
+      "Status": "양호",
+      "Check": {
+        "Status": "양호",
+        "Checks": [
+          {
+            "Name": "합성 세부 점검",
+            "Expected": "예시 기준값",
+            "Actual": "C:\\Users\\example-user\\합성-근거값",
+            "Pass": true
+          }
+        ]
+      },
+      "Current": {
+        "Status": "양호",
+        "Checks": [
+          {
+            "Name": "합성 세부 점검",
+            "Expected": "예시 기준값",
+            "Actual": "C:\\Users\\example-user\\합성-근거값",
+            "Pass": true
+          }
+        ]
+      },
+      "Remediation": null
+    },
+    {
+      "Id": "PC-05",
+      "Title": "항목의 불필요한 서비스 제거",
+      "Severity": "상",
+      "Status": "미점검",
+      "Check": {
+        "Status": "미점검",
+        "Checks": [
+          {
+            "Name": "합성 세부 점검",
+            "Expected": "예시 기준값",
+            "Actual": "C:\\Users\\example-user\\합성-근거값",
+            "Pass": false
+          }
+        ]
+      },
+      "Current": null,
+      "Remediation": null
+    },
+    {
+      "Id": "PC-06",
+      "Title": "비인가 상용 메신저 사용 금지",
+      "Severity": "상",
+      "Status": "양호",
+      "Check": {
+        "Status": "양호",
+        "Checks": [
+          {
+            "Name": "합성 세부 점검",
+            "Expected": "예시 기준값",
+            "Actual": "C:\\Users\\example-user\\합성-근거값",
+            "Pass": true
+          }
+        ]
+      },
+      "Current": {
+        "Status": "양호",
+        "Checks": [
+          {
+            "Name": "합성 세부 점검",
+            "Expected": "예시 기준값",
+            "Actual": "C:\\Users\\example-user\\합성-근거값",
+            "Pass": true
+          }
+        ]
+      },
+      "Remediation": null
+    }
+  ],
+  "Evidence": [
+    {
+      "Path": "C:\\Users\\example-user\\합성-증적.txt"
+    }
+  ],
+  "Restores": [],
+  "Errors": []
+}
